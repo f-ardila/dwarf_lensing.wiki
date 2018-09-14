@@ -1,3 +1,8 @@
+9/14:
+Bins for the signal:
+range          0.01,1.0  #Correlation range
+nbins          8     #Number of bins
+
 5/9:
 * matching mass distribution of bol-planck galaxies (1190828) to COSMOS dwarf sample (6876)
 
