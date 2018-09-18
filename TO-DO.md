@@ -1,4 +1,4 @@
 # TO DO
-* purple lines: turn this into data points with errors rather than shaded regions
+* <del>purple lines: turn this into data points with errors rather than shaded regions
 * evaluate model in the same exact radial bins (check notes)
 * make the plot again to check for stability
