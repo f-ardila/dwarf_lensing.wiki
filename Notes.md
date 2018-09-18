@@ -1,3 +1,5 @@
+9/18: make sure to install packages with conda. h5py conda installation in environment should match root.
+
 9/14:
 Bins for the signal:
 
