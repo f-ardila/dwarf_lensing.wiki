@@ -1,5 +1,7 @@
 * shared memory: `joblib`
 
+10/1: `h5py.highlevel` is deprecated. modified `/Users/fardila/anaconda/lib/python2.7/site-packages/astropy/io/misc/hdf5.py` to remove all `highlevel`
+
 9/18: make sure to install packages with conda. h5py conda installation in environment should match root.
 
 9/14:
