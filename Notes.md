@@ -1,3 +1,8 @@
+
+Mostly run on graymalking and saved to my computer (Chia): run with printing in realtime (unbuffered) piping to log file and allow for disconnecting from graymalkin:
+  - `nohup python -u MCMC/run_dee_emcee.py -config 4 --GM > MCMC/logs/run4.log &`
+__________________________________________________________________________________
+
 * shared memory: `joblib`
 
 10/1: `h5py.highlevel` is deprecated. modified `/Users/fardila/anaconda/lib/python2.7/site-packages/astropy/io/misc/hdf5.py` to remove all `highlevel`
